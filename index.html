@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#293D32">
+  <meta name="description" content="SCRIPTLE — a five-letter Bible word game.">
+  <title>SCRIPTLE | Bible Word Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Scriptle home">SCRIPTLE</a>
+      <div class="header-actions">
+        <button class="icon-button" id="helpButton" aria-label="How to play" title="How to play">?</button>
+        <button class="icon-button" id="statsButton" aria-label="Statistics" title="Statistics">▥</button>
+        <button class="icon-button" id="newGameButton" aria-label="New game" title="New game">↻</button>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">A BIBLE WORD GAME</p>
+      <h1>Find the word.<br><span>Discover the Word.</span></h1>
+      <p class="subtitle">Guess the five-letter Bible word in six tries.</p>
+    </section>
+
+    <section class="game-area" aria-label="Game board">
+      <div class="message" id="message" role="status" aria-live="polite"></div>
+      <div class="board" id="board" aria-label="Six guesses, five letters each"></div>
+      <div class="keyboard" id="keyboard" aria-label="On-screen keyboard"></div>
+    </section>
+
+    <footer>
+      <span>Made for learning and sharing God’s Word</span>
+      <span class="footer-mark">✦</span>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
